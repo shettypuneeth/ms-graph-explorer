@@ -1,0 +1,26 @@
+{
+    "name": "ms-graph-explorer",
+    "version": "1.0.0",
+    "description": "MCP server for exploring Microsoft Graph API with various tools to fetch and manipulate data.",
+    "main": "dist/index.js",
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "dev": "tsx src/index.ts"
+    },
+    "dependencies": {
+        "@azure/identity": "^4.13.0",
+        "@microsoft/kiota-authentication-azure": "^1.0.0-preview.99",
+        "@microsoft/microsoft-graph-client": "^3.0.7",
+        "@microsoft/msgraph-sdk": "^1.0.0-preview.77",
+        "@modelcontextprotocol/sdk": "^1.0.0",
+        "dotenv": "^17.2.4"
+    },
+    "devDependencies": {
+        "@microsoft/microsoft-graph-types": "^2.43.1",
+        "@types/node": "^20.0.0",
+        "tsx": "^4.7.0",
+        "typescript": "^5.3.0"
+    }
+}
